@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<color name="priority_low">#FF4CAF50</color>    <!-- Зеленый -->
+<color name="priority_medium">#FFFFC107</color> <!-- Желтый -->
+<color name="priority_high">#FFF44336</color>   <!-- Красный -->
+</resources>
